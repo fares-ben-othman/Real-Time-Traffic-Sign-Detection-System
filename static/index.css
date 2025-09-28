@@ -1,0 +1,77 @@
+/* Global styles */
+html, body {
+  text-align: center;
+  background-color: #f0ebeb; /* White background */
+  color: black; /* Default text color */
+  font-family: Arial, sans-serif; /* Common font for compatibility */
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  padding: 20px;
+}
+
+.App-header {
+  background-color: #f0ebeb; /* Light gray */
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(14px + 2vmin); /* Responsive font size */
+  color: rgb(0, 0, 0); /* Dark blueish-red text */
+}
+
+.button {
+  background-color: #00fd98; /* Bright green */
+  color: white; /* Text color */
+  border: solid white 2px; /* White border */
+  padding: 10px 20px; /* Padding for button */
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 4px; /* Rounded corners */
+  margin: 10px; /* Margin around button */
+  cursor: pointer; /* Pointer cursor for hover effect */
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); /* Shadow effects */
+}
+
+input[type="file"] {
+  background-color: #0599f5; /* Blue */
+  border: none;
+  color: white; /* White text color */
+  padding: 10px; /* Padding for file input */
+  text-align: center;
+  font-size: 16px;
+  border-radius: 4px; /* Rounded corners */
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); /* Shadow effects */
+  margin: 20px; /* Margin for spacing */
+}
+
+p {
+  margin: 20px; /* Margin around paragraph */
+  font-size: 20px; /* Adjusted font size */
+}
+
+.line {
+  height: 1px; /* Line height */
+  background-color: gray; /* Line color */
+  width: 75%; /* Line width */
+  margin: 20px auto; /* Centered with spacing */
+}
+h1{
+  color: red; 
+}
+h2{
+  font-size: 25px; 
+  color: black;
+}
+/* For hidden elements, use display:none instead of visibility:hidden to ensure proper removal from layout */
+#link {
+  display: none;
+}
+img{
+  width: 175px; 
+  height: 175px; 
+}
